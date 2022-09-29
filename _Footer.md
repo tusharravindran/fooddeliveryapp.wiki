@@ -8,4 +8,4 @@
 * UserStory -MVP 
 
 
-Please Check My [Github Profile] for more Projects
+Please Check My [Github](https://github.com/tusharravindran) for more Projects
