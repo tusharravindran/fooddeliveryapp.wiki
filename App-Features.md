@@ -15,3 +15,7 @@
 **Order view updating in real time**
 <br>
 **Dish ratings and reviews**
+<br>
+**Complaints**
+<br>
+**Logout**
