@@ -4,5 +4,12 @@
 Admin Panel
 3. This Panel have form for adding new Shop items ,Edit shop Items - Price, Name, Time to cook
 4. This Panel will have Orders request and the admin must accept and and send order took response with estimated time 
+5. Assign Confirmed Order to Delivery app
 
 User Panel 
+
+6.Login and Authenticate
+7. Ask for Address
+8. Browse menu and Add Products in certain quantity 
+9. Price must be added correctly according to quantity
+
