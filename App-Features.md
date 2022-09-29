@@ -1,12 +1,10 @@
-**User Login**
+**User Login**  and  **Shop Owner Login**
 <br>
-**Shop Owner Login**
-<br
-**SMS authentication**
+**SMS authentication OTP**
 <br>
 **Address field**
 <br>
-**Dish menu**
+**Dish menu of Shop**
 <br>
 **Cart**
 <br>
