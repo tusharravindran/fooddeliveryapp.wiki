@@ -9,6 +9,12 @@
  **4. The Panel has Help and Support Desk to communicate with user to solve User issues** <br>
  **5. It has the function to Assign Confirmed Orders to Delivery services**<br>
  **6. Now Logout to Home Page**<br>
+### Assumption - Registered User [Food Ordering Users]
+ **It gives alert "Does not have enough privilege"**
+### Assumption - Registered Delivery User [Courier]
+ **It gives alert "Does not have enough privilege"**
+
+***
 
 ## User Story- User Panel <br>
 **7.Now Click user tag to go to user Panel and Login**<br>
@@ -22,18 +28,21 @@
  **14. .Push notifications and in-app messaging to inform User about delivery and specifics with delivery services**<br>
  **15. If there is some error during payment transaction it redirects to Help and Support page** <br>
  **16. Now Logout to Home Page** <br>
+### Assumption - Non Registered User
+ **It gives alert "Please Sign Up or Login if Account Already exists"**
 
+***
 ## User Story- Delivery Panel <br>
 **17.Delvery tag in home page leads to Registration form to become a courier.**<br>
-### Assumptions: Registered User [Delivery Users]
+### Assumptions: Registered Delivery User [Courier]
 **18. Actual order base, where they can book a delivery to do.**<br>
 **19.Delivery status of an order. For instance, ready for pick-up at the restaurants, on the way, delivered.**<br>
 **20.Order history to see completed orders and payments.**<br>
 **21.All orders should be displayed by default within a 750-meter radius of the courier’s location. In addition to the set delivery time, the client address and the contact information should be included in the list of orders.**<br>
 **22.Push notifications and in-app messaging to inform couriers when the order is ready for pick up, connect with customers, and clarify specifics with the administration.**<br>
 
-
-
+### Assumption - Non Registered Delivery User [Courier]
+ **It gives alert "Does not have enough privilege ,Please Complete your registration as Courier"**
 
 
 ***
